@@ -80,6 +80,16 @@
                                             "version":  "1.4.0.0"
                                         },
                                         {
+                                            "nom":  "LE PASSAGE",
+                                            "pack":  "AURA",
+                                            "type":  "Effet visuel",
+                                            "description":  "Un voyage sans fin en 3D : tu marches d\u0027un monde à l\u0027autre, et les portes et les lumières suivent ta musique. 9 mondes en 3 styles, réels, surréels et sombres : canyon, forêt, temple englouti, océan dans le ciel, échecs géants, escaliers impossibles, cathédrale, tunnel, usine. Regarde à la souris, marche, ou laisse-toi porter. Le .exe suit la musique du PC, le plugin suit ta piste.",
+                                            "exe":  "https://github.com/void-soft/void-soft.github.io/releases/download/fichiers/Passage.exe",
+                                            "vst3":  "https://github.com/void-soft/void-soft.github.io/releases/download/fichiers/LePassage-VST3.zip",
+                                            "image":  "Passage.jpg",
+                                            "version":  null
+                                        },
+                                        {
                                             "nom":  "VORACE",
                                             "pack":  "AURA",
                                             "type":  "Effet audio",
