@@ -73,11 +73,11 @@
                                             "nom":  "PRANA",
                                             "pack":  "AURA",
                                             "type":  "Instrument",
-                                            "description":  "Un instrument qui crée des ambiances sonores. Le corps sert de commande : 7 points, 7 couches de son, et un curseur de Matière à Lumière qui le fait s\u0027éparpiller. 8 ambiances, 36 sons. En plugin, joue des notes : elles choisissent la tonalité et les accords. Anatomie : BodyParts3D, © DBCLS, CC BY 4.0, modifiée.",
+                                            "description":  "Un instrument qui crée des ambiances sonores. Le corps sert de commande : 7 points, 7 couches de son, et un curseur de Matière à Lumière qui le fait s\u0027éparpiller. 8 ambiances, 36 sons, et un piano en bas pour jouer tes notes, avec un timbre pour chaque ambiance. En plugin, joue aussi avec ton clavier MIDI : tes notes choisissent la tonalité et les accords. Anatomie : BodyParts3D, © DBCLS, CC BY 4.0, modifiée.",
                                             "exe":  "Prana.exe",
                                             "vst3":  "Prana-VST3.zip",
                                             "image":  "Prana.jpg",
-                                            "version":  "1.3.0.0"
+                                            "version":  "1.4.0.0"
                                         },
                                         {
                                             "nom":  "VORACE",
