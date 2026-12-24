@@ -64,8 +64,8 @@
                   {
                       "nom":  "AURA",
                       "resume":  "Le pack lumineux",
-                      "direction_artistique":  "Corps et fils de lumière, or et couleurs de temple. Des ambiances et des sons, calmes ou sacrés.",
-                      "art_direction_en":  "Luminous range: bodies and threads of light, gold and temple colours. Atmospheres and sounds, calm or sacred.",
+                      "direction_artistique":  "Corps, bêtes et fils de lumière, or et couleurs de temple. Des ambiances et des sons, calmes ou sacrés.",
+                      "art_direction_en":  "Luminous range: bodies, beasts and threads of light, gold and temple colours. Atmospheres and sounds, calm or sacred.",
                       "couleur":  "#8a5fc0",
                       "icone":  "icone-aura.svg",
                       "logiciels":  [
@@ -78,6 +78,16 @@
                                             "vst3":  "Prana-VST3.zip",
                                             "image":  "Prana.jpg",
                                             "version":  "1.3.0.0"
+                                        },
+                                        {
+                                            "nom":  "VORACE",
+                                            "pack":  "AURA",
+                                            "type":  "Effet audio",
+                                            "description":  "Un effet qui dévore ton son. Quatre bêtes en 3D, loup, lion, dragon et serpent, ouvrent la gueule sur ta musique. 7 effets clairs : saturation, sous-octave, filtre, gate, stutter, chorus et réverb, avec 26 variantes et 24 presets.",
+                                            "exe":  null,
+                                            "vst3":  "Vorace-VST3.zip",
+                                            "image":  "Vorace.jpg",
+                                            "version":  null
                                         },
                                         {
                                             "nom":  "AURA BEING",

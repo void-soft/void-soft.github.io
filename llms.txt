@@ -16,10 +16,11 @@ Dark range: black, blood red, grain and glitch. Unsettling visuals that react to
 
 ## Pack AURA : le pack lumineux
 
-Corps et fils de lumière, or et couleurs de temple. Des ambiances et des sons, calmes ou sacrés.
-Luminous range: bodies and threads of light, gold and temple colours. Atmospheres and sounds, calm or sacred.
+Corps, bêtes et fils de lumière, or et couleurs de temple. Des ambiances et des sons, calmes ou sacrés.
+Luminous range: bodies, beasts and threads of light, gold and temple colours. Atmospheres and sounds, calm or sacred.
 
 - **PRANA** (Instrument, pack AURA) : Un instrument qui crée des ambiances sonores. Le corps sert de commande : 7 points, 7 couches de son, et un curseur de Matière à Lumière qui le fait s'éparpiller. 8 ambiances, 36 sons. En plugin, joue des notes : elles choisissent la tonalité et les accords. Anatomie : BodyParts3D, © DBCLS, CC BY 4.0, modifiée. [exe](https://void-soft.github.io/Prana.exe) | [VST3](https://void-soft.github.io/Prana-VST3.zip) | [image](https://void-soft.github.io/Prana.jpg)
+- **VORACE** (Effet audio, pack AURA) : Un effet qui dévore ton son. Quatre bêtes en 3D, loup, lion, dragon et serpent, ouvrent la gueule sur ta musique. 7 effets clairs : saturation, sous-octave, filtre, gate, stutter, chorus et réverb, avec 26 variantes et 24 presets. [VST3](https://void-soft.github.io/Vorace-VST3.zip) | [image](https://void-soft.github.io/Vorace.jpg)
 - **AURA BEING** (Effet visuel, pack AURA) : Un être en méditation que tu composes : tête, ailes, mandala, os, muscles et vaisseaux dessinés trait par trait. 28 fonds au choix, des tunnels d'yeux aux temples d'or, qui peuvent défiler sur le beat. Il respire et s'illumine sur ta musique. [exe](https://void-soft.github.io/AuraBeing.exe) | [VST3](https://void-soft.github.io/AuraBeing-VST3.zip) | [image](https://void-soft.github.io/AuraBeing.jpg)
 
 Catalogue complet : https://void-soft.github.io/catalogue.json
