@@ -1,0 +1,95 @@
+{
+    "note":  "VOID et AURA sont deux gammes separees, avec chacune sa direction artistique.",
+    "packs":  [
+                  {
+                      "nom":  "VOID",
+                      "resume":  "Le pack sombre",
+                      "direction_artistique":  "Noir, rouge sang, grain et glitch. Des visuels inquiétants qui réagissent à la musique.",
+                      "art_direction_en":  "Dark range: black, blood red, grain and glitch. Unsettling visuals that react to music.",
+                      "couleur":  "#d80a1e",
+                      "icone":  "icone-void.svg",
+                      "logiciels":  [
+                                        {
+                                            "nom":  "VOID HEART",
+                                            "pack":  "VOID",
+                                            "type":  "Effet visuel",
+                                            "description":  "Un cœur humain qui bat sur le kick de ta musique, avec son électrocardiogramme : chair, chrome, verre, braise, barbelés, épées, flammes. Plus de son ? Il s\u0027arrête.",
+                                            "exe":  "VoidHeart.exe",
+                                            "vst3":  "VoidHeart-VST3.zip",
+                                            "image":  "VoidHeart.jpg",
+                                            "version":  "1.1.0.0"
+                                        },
+                                        {
+                                            "nom":  "VOID HAND",
+                                            "pack":  "VOID",
+                                            "type":  "Effet visuel",
+                                            "description":  "Une main réaliste qui suit la souris : 79 gestes, 30 animations, 80 looks, bagues, tatouages, menottes.",
+                                            "exe":  "VoidHand.exe",
+                                            "vst3":  "VoidHand-VST3.zip",
+                                            "image":  "VoidHand.jpg",
+                                            "version":  "2.5.0.0"
+                                        },
+                                        {
+                                            "nom":  "VOID TYPE",
+                                            "pack":  "VOID",
+                                            "type":  "Effet visuel",
+                                            "description":  "Tes paroles animées sur ta musique, que tu bouges à la souris. En plugin, elles suivent la lecture de ton projet.",
+                                            "exe":  "VoidType.exe",
+                                            "vst3":  "VoidType-VST3.zip",
+                                            "image":  "VoidType.jpg",
+                                            "version":  "2.2.0.0"
+                                        },
+                                        {
+                                            "nom":  "VOID FACE",
+                                            "pack":  "VOID",
+                                            "type":  "Effet visuel",
+                                            "description":  "Des portraits-robots à mélanger, qui te suivent du regard, parlent, rient ou hurlent tout seuls.",
+                                            "exe":  "VoidFace.exe",
+                                            "vst3":  "VoidFace-VST3.zip",
+                                            "image":  "VoidFace.jpg",
+                                            "version":  "4.2.0.0"
+                                        },
+                                        {
+                                            "nom":  "VOID EYE",
+                                            "pack":  "VOID",
+                                            "type":  "Effet visuel",
+                                            "description":  "Un œil très sombre qui suit la souris ou bouge tout seul, pour tes visuels.",
+                                            "exe":  "VoidEye.exe",
+                                            "vst3":  "VoidEye-VST3.zip",
+                                            "image":  "VoidEye.jpg",
+                                            "version":  "3.2.0.0"
+                                        }
+                                    ]
+                  },
+                  {
+                      "nom":  "AURA",
+                      "resume":  "Le pack lumineux",
+                      "direction_artistique":  "Corps et fils de lumière, or et couleurs de temple. Des ambiances et des sons, calmes ou sacrés.",
+                      "art_direction_en":  "Luminous range: bodies and threads of light, gold and temple colours. Atmospheres and sounds, calm or sacred.",
+                      "couleur":  "#8a5fc0",
+                      "icone":  "icone-aura.svg",
+                      "logiciels":  [
+                                        {
+                                            "nom":  "PRANA",
+                                            "pack":  "AURA",
+                                            "type":  "Instrument",
+                                            "description":  "Un instrument qui crée des ambiances sonores. Le corps sert de commande : 7 points, 7 couches de son, et un curseur de Matière à Lumière qui le fait s\u0027éparpiller. 8 ambiances, 36 sons. En plugin, joue des notes : elles choisissent la tonalité et les accords. Anatomie : BodyParts3D, © DBCLS, CC BY 4.0, modifiée.",
+                                            "exe":  "Prana.exe",
+                                            "vst3":  "Prana-VST3.zip",
+                                            "image":  "Prana.jpg",
+                                            "version":  "1.3.0.0"
+                                        },
+                                        {
+                                            "nom":  "AURA BEING",
+                                            "pack":  "AURA",
+                                            "type":  "Effet visuel",
+                                            "description":  "Un être en méditation que tu composes : tête, ailes, mandala, os, muscles et vaisseaux dessinés trait par trait. 28 fonds au choix, des tunnels d\u0027yeux aux temples d\u0027or, qui peuvent défiler sur le beat. Il respire et s\u0027illumine sur ta musique.",
+                                            "exe":  "AuraBeing.exe",
+                                            "vst3":  "AuraBeing-VST3.zip",
+                                            "image":  "AuraBeing.jpg",
+                                            "version":  "2.1.0.0"
+                                        }
+                                    ]
+                  }
+              ]
+}
