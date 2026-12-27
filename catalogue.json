@@ -37,7 +37,7 @@
                                             "exe":  "VoidType.exe",
                                             "vst3":  "VoidType-VST3.zip",
                                             "image":  "VoidType.jpg",
-                                            "version":  "2.2.0.0"
+                                            "version":  "2.4.0.0"
                                         },
                                         {
                                             "nom":  "VOID FACE",
@@ -87,7 +87,7 @@
                                             "exe":  "https://github.com/void-soft/void-soft.github.io/releases/download/fichiers/Passage.exe",
                                             "vst3":  "https://github.com/void-soft/void-soft.github.io/releases/download/fichiers/LePassage-VST3.zip",
                                             "image":  "Passage.jpg",
-                                            "version":  null
+                                            "version":  ""
                                         },
                                         {
                                             "nom":  "VORACE",
