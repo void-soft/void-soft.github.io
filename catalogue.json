@@ -19,6 +19,9 @@
                                             "description_fr":  "Un cœur humain qui bat sur le kick de ta musique, avec son électrocardiogramme : chair, chrome, verre, braise, barbelés, épées, flammes. Plus de son ? Il s\u0027arrête.",
                                             "exe":  "VoidHeart.exe",
                                             "vst3":  "VoidHeart-VST3.zip",
+                                            "mac":  [
+                                                        "https://github.com/void-soft/void-soft.github.io/releases/download/fichiers/VoidHeart-Mac.zip"
+                                                    ],
                                             "image":  "VoidHeart.jpg",
                                             "version":  "1.2.0.0"
                                         },
@@ -31,6 +34,9 @@
                                             "description_fr":  "Une main réaliste qui suit la souris : 79 gestes, 30 animations, 80 looks, bagues, tatouages, menottes.",
                                             "exe":  "VoidHand.exe",
                                             "vst3":  "VoidHand-VST3.zip",
+                                            "mac":  [
+                                                        "https://github.com/void-soft/void-soft.github.io/releases/download/fichiers/VoidHand-Mac.zip"
+                                                    ],
                                             "image":  "VoidHand.jpg",
                                             "version":  "2.6.0.0"
                                         },
@@ -43,6 +49,9 @@
                                             "description_fr":  "Tes paroles animées sur ta musique, que tu bouges à la souris. En plugin, elles suivent la lecture de ton projet.",
                                             "exe":  "VoidType.exe",
                                             "vst3":  "VoidType-VST3.zip",
+                                            "mac":  [
+                                                        "https://github.com/void-soft/void-soft.github.io/releases/download/fichiers/VoidType-Mac.zip"
+                                                    ],
                                             "image":  "VoidType.jpg",
                                             "version":  "2.5.0.0"
                                         },
@@ -55,6 +64,9 @@
                                             "description_fr":  "Des portraits-robots à mélanger, qui te suivent du regard, parlent, rient ou hurlent tout seuls.",
                                             "exe":  "VoidFace.exe",
                                             "vst3":  "VoidFace-VST3.zip",
+                                            "mac":  [
+                                                        "https://github.com/void-soft/void-soft.github.io/releases/download/fichiers/VoidFace-Mac.zip"
+                                                    ],
                                             "image":  "VoidFace.jpg",
                                             "version":  "4.3.0.0"
                                         },
@@ -67,6 +79,9 @@
                                             "description_fr":  "Un œil très sombre qui suit la souris ou bouge tout seul, pour tes visuels.",
                                             "exe":  "VoidEye.exe",
                                             "vst3":  "VoidEye-VST3.zip",
+                                            "mac":  [
+                                                        "https://github.com/void-soft/void-soft.github.io/releases/download/fichiers/VoidEye-Mac.zip"
+                                                    ],
                                             "image":  "VoidEye.jpg",
                                             "version":  "3.3.0.0"
                                         }
@@ -90,6 +105,10 @@
                                             "description_fr":  "Un instrument qui crée des ambiances sonores. Le corps sert de commande : 7 points, 7 couches de son, et un curseur de Matière à Lumière qui le fait s\u0027éparpiller. 8 ambiances, 36 sons, et un piano en bas pour jouer tes notes, avec un timbre pour chaque ambiance. Se joue aussi avec un vrai clavier MIDI, dans le plugin et dans le .exe. Anatomie : BodyParts3D, © DBCLS, CC BY 4.0, modifiée.",
                                             "exe":  "Prana.exe",
                                             "vst3":  "Prana-VST3.zip",
+                                            "mac":  [
+                                                        "https://github.com/void-soft/void-soft.github.io/releases/download/fichiers/Prana-App-Mac.zip",
+                                                        "https://github.com/void-soft/void-soft.github.io/releases/download/fichiers/Prana-Mac.zip"
+                                                    ],
                                             "image":  "Prana.jpg",
                                             "version":  "1.5.0.0"
                                         },
@@ -102,6 +121,10 @@
                                             "description_fr":  "Un voyage sans fin en 3D : tu marches d\u0027un monde à l\u0027autre, et les portes et les lumières suivent ta musique. 9 mondes en 3 styles, réels, surréels et sombres : canyon, forêt, temple englouti, océan dans le ciel, échecs géants, escaliers impossibles, cathédrale, tunnel, usine. Regarde à la souris, marche, ou laisse-toi porter. Le .exe suit la musique du PC, le plugin suit ta piste.",
                                             "exe":  "https://github.com/void-soft/void-soft.github.io/releases/download/fichiers/Passage.exe",
                                             "vst3":  "https://github.com/void-soft/void-soft.github.io/releases/download/fichiers/LePassage-VST3.zip",
+                                            "mac":  [
+                                                        "https://github.com/void-soft/void-soft.github.io/releases/download/fichiers/LePassage-App-Mac.zip",
+                                                        "https://github.com/void-soft/void-soft.github.io/releases/download/fichiers/LePassage-Mac.zip"
+                                                    ],
                                             "image":  "Passage.jpg",
                                             "version":  ""
                                         },
@@ -114,6 +137,9 @@
                                             "description_fr":  "Un effet qui dévore ton son. Quatre bêtes en 3D, loup, lion, dragon et serpent, ouvrent la gueule sur ta musique. 7 effets clairs : saturation, sous-octave, filtre, gate, stutter, chorus et réverb, avec 26 variantes et 24 presets.",
                                             "exe":  null,
                                             "vst3":  "Vorace-VST3.zip",
+                                            "mac":  [
+                                                        "https://github.com/void-soft/void-soft.github.io/releases/download/fichiers/Vorace-Mac.zip"
+                                                    ],
                                             "image":  "Vorace.jpg",
                                             "version":  null
                                         },
@@ -126,6 +152,9 @@
                                             "description_fr":  "Un être en méditation que tu composes : tête, ailes, mandala, os, muscles et vaisseaux dessinés trait par trait. 28 fonds au choix, des tunnels d\u0027yeux aux temples d\u0027or, qui peuvent défiler sur le beat. Il respire et s\u0027illumine sur ta musique.",
                                             "exe":  "AuraBeing.exe",
                                             "vst3":  "AuraBeing-VST3.zip",
+                                            "mac":  [
+                                                        "https://github.com/void-soft/void-soft.github.io/releases/download/fichiers/AuraBeing-Mac.zip"
+                                                    ],
                                             "image":  "AuraBeing.jpg",
                                             "version":  "2.2.0.0"
                                         }
