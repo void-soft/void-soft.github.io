@@ -1,27 +1,27 @@
-# VOID et AURA
+# VOID and AURA
 
-Deux gammes séparées de logiciels et de plugins VST3 pour Windows. Chacune a sa propre direction artistique : ne pas les mélanger.
-Two separate ranges of Windows apps and VST3 plugins, each with its own art direction. Every program is in French and English.
+Two separate ranges of apps and VST3 plugins for Windows, each with its own art direction: do not mix them. Every program is in English, with French as an option.
+Deux gammes séparées, chacune avec sa direction artistique. Tout est en anglais, avec le français en option.
 
-## <img src="icone-void.svg" width="44" alt=""> Pack VOID : le pack sombre
+## <img src="icone-void.svg" width="44" alt=""> VOID pack: the dark pack
 
+Black, blood red, grain and glitch. Unsettling visuals that react to music.
 Noir, rouge sang, grain et glitch. Des visuels inquiétants qui réagissent à la musique.
-Dark range: black, blood red, grain and glitch. Unsettling visuals that react to music.
 
-- **VOID HEART** (Effet visuel, pack VOID) : Un cœur humain qui bat sur le kick de ta musique, avec son électrocardiogramme : chair, chrome, verre, braise, barbelés, épées, flammes. Plus de son ? Il s'arrête. [exe](https://void-soft.github.io/VoidHeart.exe) | [VST3](https://void-soft.github.io/VoidHeart-VST3.zip) | [image](https://void-soft.github.io/VoidHeart.jpg)
-- **VOID HAND** (Effet visuel, pack VOID) : Une main réaliste qui suit la souris : 79 gestes, 30 animations, 80 looks, bagues, tatouages, menottes. [exe](https://void-soft.github.io/VoidHand.exe) | [VST3](https://void-soft.github.io/VoidHand-VST3.zip) | [image](https://void-soft.github.io/VoidHand.jpg)
-- **VOID TYPE** (Effet visuel, pack VOID) : Tes paroles animées sur ta musique, que tu bouges à la souris. En plugin, elles suivent la lecture de ton projet. [exe](https://void-soft.github.io/VoidType.exe) | [VST3](https://void-soft.github.io/VoidType-VST3.zip) | [image](https://void-soft.github.io/VoidType.jpg)
-- **VOID FACE** (Effet visuel, pack VOID) : Des portraits-robots à mélanger, qui te suivent du regard, parlent, rient ou hurlent tout seuls. [exe](https://void-soft.github.io/VoidFace.exe) | [VST3](https://void-soft.github.io/VoidFace-VST3.zip) | [image](https://void-soft.github.io/VoidFace.jpg)
-- **VOID EYE** (Effet visuel, pack VOID) : Un œil très sombre qui suit la souris ou bouge tout seul, pour tes visuels. [exe](https://void-soft.github.io/VoidEye.exe) | [VST3](https://void-soft.github.io/VoidEye-VST3.zip) | [image](https://void-soft.github.io/VoidEye.jpg)
+- **VOID HEART** (visual effect, VOID pack): A human heart that beats on the kick of your music, with its own ECG: flesh, chrome, glass, embers, barbed wire, swords, flames. No more sound? It stops. [exe](https://void-soft.github.io/VoidHeart.exe) | [VST3](https://void-soft.github.io/VoidHeart-VST3.zip) | [image](https://void-soft.github.io/VoidHeart.jpg)
+- **VOID HAND** (visual effect, VOID pack): A realistic hand that follows the mouse: 79 gestures, 30 animations, 80 looks, rings, tattoos, handcuffs. [exe](https://void-soft.github.io/VoidHand.exe) | [VST3](https://void-soft.github.io/VoidHand-VST3.zip) | [image](https://void-soft.github.io/VoidHand.jpg)
+- **VOID TYPE** (visual effect, VOID pack): Your lyrics, animated to your music and moved with the mouse. As a plugin, they follow the playback of your project. [exe](https://void-soft.github.io/VoidType.exe) | [VST3](https://void-soft.github.io/VoidType-VST3.zip) | [image](https://void-soft.github.io/VoidType.jpg)
+- **VOID FACE** (visual effect, VOID pack): Identikit portraits to mix, which follow you with their eyes, talk, laugh or scream on their own. [exe](https://void-soft.github.io/VoidFace.exe) | [VST3](https://void-soft.github.io/VoidFace-VST3.zip) | [image](https://void-soft.github.io/VoidFace.jpg)
+- **VOID EYE** (visual effect, VOID pack): A very dark eye that follows the mouse or moves on its own, for your visuals. [exe](https://void-soft.github.io/VoidEye.exe) | [VST3](https://void-soft.github.io/VoidEye-VST3.zip) | [image](https://void-soft.github.io/VoidEye.jpg)
 
-## <img src="icone-aura.svg" width="44" alt=""> Pack AURA : le pack lumineux
+## <img src="icone-aura.svg" width="44" alt=""> AURA pack: the luminous pack
 
+Bodies, beasts and threads of light, gold and temple colours. Moods and sounds, calm or sacred.
 Corps, bêtes et fils de lumière, or et couleurs de temple. Des ambiances et des sons, calmes ou sacrés.
-Luminous range: bodies, beasts and threads of light, gold and temple colours. Atmospheres and sounds, calm or sacred.
 
-- **PRANA** (Instrument, pack AURA) : Un instrument qui crée des ambiances sonores. Le corps sert de commande : 7 points, 7 couches de son, et un curseur de Matière à Lumière qui le fait s'éparpiller. 8 ambiances, 36 sons, et un piano en bas pour jouer tes notes, avec un timbre pour chaque ambiance. En plugin, joue aussi avec ton clavier MIDI : tes notes choisissent la tonalité et les accords. Anatomie : BodyParts3D, © DBCLS, CC BY 4.0, modifiée. [exe](https://void-soft.github.io/Prana.exe) | [VST3](https://void-soft.github.io/Prana-VST3.zip) | [image](https://void-soft.github.io/Prana.jpg)
-- **LE PASSAGE** (Effet visuel, pack AURA) : Un voyage sans fin en 3D : tu marches d'un monde à l'autre, et les portes et les lumières suivent ta musique. 9 mondes en 3 styles, réels, surréels et sombres : canyon, forêt, temple englouti, océan dans le ciel, échecs géants, escaliers impossibles, cathédrale, tunnel, usine. Regarde à la souris, marche, ou laisse-toi porter. Le .exe suit la musique du PC, le plugin suit ta piste. [exe](https://github.com/void-soft/void-soft.github.io/releases/download/fichiers/Passage.exe) | [VST3](https://github.com/void-soft/void-soft.github.io/releases/download/fichiers/LePassage-VST3.zip) | [image](https://void-soft.github.io/Passage.jpg)
-- **VORACE** (Effet audio, pack AURA) : Un effet qui dévore ton son. Quatre bêtes en 3D, loup, lion, dragon et serpent, ouvrent la gueule sur ta musique. 7 effets clairs : saturation, sous-octave, filtre, gate, stutter, chorus et réverb, avec 26 variantes et 24 presets. [VST3](https://void-soft.github.io/Vorace-VST3.zip) | [image](https://void-soft.github.io/Vorace.jpg)
-- **AURA BEING** (Effet visuel, pack AURA) : Un être en méditation que tu composes : tête, ailes, mandala, os, muscles et vaisseaux dessinés trait par trait. 28 fonds au choix, des tunnels d'yeux aux temples d'or, qui peuvent défiler sur le beat. Il respire et s'illumine sur ta musique. [exe](https://void-soft.github.io/AuraBeing.exe) | [VST3](https://void-soft.github.io/AuraBeing-VST3.zip) | [image](https://void-soft.github.io/AuraBeing.jpg)
+- **PRANA** (instrument, AURA pack): An instrument that creates moods. The body is the controller: 7 points, 7 layers of sound, and a slider from Material to Light that scatters it. 8 moods, 36 sounds, and a piano at the bottom to play your notes, with its own tone for each mood. It also plays from a real MIDI keyboard, in the plugin and in the .exe. Anatomy: BodyParts3D, © DBCLS, CC BY 4.0, modified. [exe](https://void-soft.github.io/Prana.exe) | [VST3](https://void-soft.github.io/Prana-VST3.zip) | [image](https://void-soft.github.io/Prana.jpg)
+- **LE PASSAGE** (visual effect, AURA pack): An endless 3D journey: you walk from one world to the next, and the doors and lights follow your music. 9 worlds in 3 styles, real, surreal and dark: canyon, forest, sunken temple, ocean in the sky, giant chess, impossible stairs, cathedral, tunnel, factory. Look around with the mouse, walk, or let it carry you. The .exe follows the PC's music, the plugin follows your track. [exe](https://github.com/void-soft/void-soft.github.io/releases/download/fichiers/Passage.exe) | [VST3](https://github.com/void-soft/void-soft.github.io/releases/download/fichiers/LePassage-VST3.zip) | [image](https://void-soft.github.io/Passage.jpg)
+- **VORACE** (audio effect, AURA pack): An effect that devours your sound. Four 3D beasts, wolf, lion, dragon and snake, open their jaws to your music. 7 clear effects: saturation, sub-octave, filter, gate, stutter, chorus and reverb, with 26 variants and 24 presets. [VST3](https://void-soft.github.io/Vorace-VST3.zip) | [image](https://void-soft.github.io/Vorace.jpg)
+- **AURA BEING** (visual effect, AURA pack): A being in meditation that you compose: head, wings, mandala, bones, muscles and vessels drawn line by line. 28 backdrops, from tunnels of eyes to golden temples, which can change on the beat. It breathes and lights up to your music. [exe](https://void-soft.github.io/AuraBeing.exe) | [VST3](https://void-soft.github.io/AuraBeing-VST3.zip) | [image](https://void-soft.github.io/AuraBeing.jpg)
 
-Catalogue complet : https://void-soft.github.io/catalogue.json
+Full catalogue: https://void-soft.github.io/catalogue.json
