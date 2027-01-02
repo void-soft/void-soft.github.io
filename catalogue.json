@@ -1,5 +1,5 @@
 {
-    "note":  "VOID and AURA are two separate ranges, each with its own art direction. Do not mix them. / VOID et AURA sont deux gammes separees.",
+    "note":  "VOID, AURA and RELIC are three separate ranges, each with its own art direction. Do not mix them. / VOID, AURA et RELIC sont trois gammes separees.",
     "packs":  [
                   {
                       "nom":  "VOID",
@@ -157,6 +157,32 @@
                                                     ],
                                             "image":  "AuraBeing.jpg",
                                             "version":  "2.2.0.0"
+                                        }
+                                    ]
+                  },
+                  {
+                      "nom":  "RELIC",
+                      "resume":  "The medieval pack",
+                      "resume_fr":  "Le pack médiéval",
+                      "art_direction":  "Antique engravings, gothic shapes and silver chrome. Tools to create your own images.",
+                      "direction_artistique_fr":  "Gravures anciennes, gothique et chrome argenté. Des outils pour créer tes propres images.",
+                      "couleur":  "#c9d0e0",
+                      "icone":  "icone-relic.svg",
+                      "logiciels":  [
+                                        {
+                                            "nom":  "RELIC BLASON",
+                                            "pack":  "RELIC",
+                                            "type":  "Logo maker",
+                                            "type_fr":  "Créateur de logos",
+                                            "description":  "A logo maker for collectives, labels, brands and crews: 1,206 drawings, most of them antique engravings, and 585 templates to change as you like. Write your name, pick a template, swap the pieces, or let it surprise you. Flat white on black by default, with background, colors, effects and your own image behind if you want them. Exports to PNG, SVG and PDF, and you can sell your logos.",
+                                            "description_fr":  "Un créateur de logos pour collectifs, labels, marques et équipes : 1206 dessins, en majorité des gravures anciennes, et 585 modèles à changer comme tu veux. Écris ton nom, choisis un modèle, change les pièces, ou laisse-toi surprendre. À plat, blanc sur noir, avec fond, couleurs, effets et ta propre image derrière si tu veux. Export en PNG, SVG et PDF, et tu peux vendre tes logos.",
+                                            "exe":  "RelicBlason.exe",
+                                            "vst3":  null,
+                                            "mac":  [
+                                                        "https://github.com/void-soft/void-soft.github.io/releases/download/fichiers/RelicBlason-Mac.zip"
+                                                    ],
+                                            "image":  "RelicBlason.jpg",
+                                            "version":  "0.8.0.0"
                                         }
                                     ]
                   }

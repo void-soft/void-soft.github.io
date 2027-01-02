@@ -1,7 +1,7 @@
-# VOID and AURA
+# VOID, AURA and RELIC
 
-Two separate ranges of apps and VST3 plugins for Windows and Mac, each with its own art direction: do not mix them. Every program is in English, with French as an option.
-Deux gammes séparées, chacune avec sa direction artistique. Tout est en anglais, avec le français en option.
+Three separate ranges of apps and VST3 plugins for Windows and Mac, each with its own art direction: do not mix them. Every program is in English, with French as an option.
+Trois gammes séparées, chacune avec sa direction artistique. Tout est en anglais, avec le français en option.
 
 ## <img src="icone-void.svg" width="44" alt=""> VOID pack: the dark pack
 
@@ -23,5 +23,12 @@ Corps, bêtes et fils de lumière, or et couleurs de temple. Des ambiances et de
 - **LE PASSAGE** (visual effect, AURA pack): An endless 3D journey: you walk from one world to the next, and the doors and lights follow your music. 9 worlds in 3 styles, real, surreal and dark: canyon, forest, sunken temple, ocean in the sky, giant chess, impossible stairs, cathedral, tunnel, factory. Look around with the mouse, walk, or let it carry you. The .exe follows the PC's music, the plugin follows your track. [exe](https://github.com/void-soft/void-soft.github.io/releases/download/fichiers/Passage.exe) | [VST3](https://github.com/void-soft/void-soft.github.io/releases/download/fichiers/LePassage-VST3.zip) | [LePassage-App-Mac.zip](https://github.com/void-soft/void-soft.github.io/releases/download/fichiers/LePassage-App-Mac.zip) | [LePassage-Mac.zip](https://github.com/void-soft/void-soft.github.io/releases/download/fichiers/LePassage-Mac.zip) | [image](https://void-soft.github.io/Passage.jpg)
 - **VORACE** (audio effect, AURA pack): An effect that devours your sound. Four 3D beasts, wolf, lion, dragon and snake, open their jaws to your music. 7 clear effects: saturation, sub-octave, filter, gate, stutter, chorus and reverb, with 26 variants and 24 presets. [VST3](https://void-soft.github.io/Vorace-VST3.zip) | [Vorace-Mac.zip](https://github.com/void-soft/void-soft.github.io/releases/download/fichiers/Vorace-Mac.zip) | [image](https://void-soft.github.io/Vorace.jpg)
 - **AURA BEING** (visual effect, AURA pack): A being in meditation that you compose: head, wings, mandala, bones, muscles and vessels drawn line by line. 28 backdrops, from tunnels of eyes to golden temples, which can change on the beat. It breathes and lights up to your music. [exe](https://void-soft.github.io/AuraBeing.exe) | [VST3](https://void-soft.github.io/AuraBeing-VST3.zip) | [AuraBeing-Mac.zip](https://github.com/void-soft/void-soft.github.io/releases/download/fichiers/AuraBeing-Mac.zip) | [image](https://void-soft.github.io/AuraBeing.jpg)
+
+## <img src="icone-relic.svg" width="44" alt=""> RELIC pack: the medieval pack
+
+Antique engravings, gothic shapes and silver chrome. Tools to create your own images.
+Gravures anciennes, gothique et chrome argenté. Des outils pour créer tes propres images.
+
+- **RELIC BLASON** (logo maker, RELIC pack): A logo maker for collectives, labels, brands and crews: 1,206 drawings, most of them antique engravings, and 585 templates to change as you like. Write your name, pick a template, swap the pieces, or let it surprise you. Flat white on black by default, with background, colors, effects and your own image behind if you want them. Exports to PNG, SVG and PDF, and you can sell your logos. [exe](https://void-soft.github.io/RelicBlason.exe) | [RelicBlason-Mac.zip](https://github.com/void-soft/void-soft.github.io/releases/download/fichiers/RelicBlason-Mac.zip) | [image](https://void-soft.github.io/RelicBlason.jpg)
 
 Full catalogue: https://void-soft.github.io/catalogue.json
